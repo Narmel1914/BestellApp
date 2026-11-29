@@ -6,16 +6,22 @@
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
-
-html,
 body {
-  height: 100vh;
   width: 100%;
 }
+.main {
+  width: calc(100vh - 146px);
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
 
+  /* Optionnel : si vous voulez un fond différent pour le header/footer 
+     qui touche les bords, ne mettez pas le background-color ici. */
+}
 .header-wrapper {
   background-color: #e76c1f;
   justify-content: space-between;
+  align-items: flex-start;
 }
 header {
   display: flex;
@@ -23,24 +29,25 @@ header {
   width: 100%;
   gap: 700px;
   align-items: center;
-  padding-left: 120px;
-  padding-right: 120px;
+  justify-content: center;
   position: fixed;
 }
 
 .img-bestellApp {
   height: 38px;
   gap: 4px;
-  padding-right: 120px;
 }
 .heroe-section-content {
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 .landing-section {
   background-position: center;
-  /*height: 508px;*/
-  max-width: 1440px;
+  /*height: 508px
+  max-width: 1440px;;*/
+  width: 100%;
+
   display: flex;
   align-items: center;
   flex-direction: column;
@@ -63,12 +70,13 @@ header {
   align-items: center;
   transform: translateY(-110px);
 }
+
 .restaurant-wrapper-content {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-items: center;
-  gap: 20px;
+  gap: 10px;
 }
 .span-burger {
   font-family: "Palanquin", sans-serif;
@@ -94,7 +102,6 @@ header {
   text-align: left;
 }
 .restaurant-rating {
-  width: 120px;
   height: auto;
   display: flex;
   flex-direction: row;
@@ -106,7 +113,8 @@ header {
   display: flex;
   flex-direction: row;
   align-content: center;
-  justify-content: center;
+  justify-content: left;
+  gap: -1px;
 }
 .rating-star {
   display: flex;
@@ -138,103 +146,15 @@ header {
   flex-direction: column;
 }
 
-.burger-categorie {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-items: center;
-  gap: 10px;
-  background-color: #e76c1f;
-  height: 60px;
-}
-.burger {
-  color: white;
-  font-family: "Palanquin", sans-serif;
-  font-weight: 700;
-  font-size: 40px;
-  display: flex;
-  text-align: left;
-  align-items: flex-start;
-
-  display: flex;
-  align-items: center;
-}
-.pizza-categorie {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-items: center;
-  gap: 10px;
-  background-color: #e76c1f;
-  height: 60px;
-}
-
-.pizza {
-  color: white;
-  font-family: "Palanquin", sans-serif;
-  font-weight: 700;
-  font-size: 40px;
-  display: flex;
-  text-align: left;
-  align-items: flex-start;
-  display: flex;
-  align-items: center;
-}
-
-.salad-categorie {
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-  background-color: #e76c1f;
-  color: white;
-  height: 60px;
-}
-.img-burger-categorie {
-  width: 70px;
-  height: 81px;
-  transform: translateY(-9px);
-}
-
-.img-pizza-categorie {
-  width: 70px;
-  height: 81px;
-  transform: translateY(-10px);
-}
-.img-salad-categorie {
-  width: 70px;
-  height: 81px;
-  transform: translateY(-10px);
-}
-
-button .btn-icon {
-  cursor: pointer;
-  color: red;
-  background-color: white;
-  border: none;
-  font-size: 24px;
-  font-weight: 400;
-}
-/*
-
 .btn-icon {
-  fill: red;
-  background-color: white;
-
+  /*background-color: white;*/
+  width: 99px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: none;
+  border-radius: 30px;
 }
 
-.bi-plus-lg {
-  color: red;
-  font-size: 24px;
-  border-radius: 50px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-*/
 .footer-wrapper {
   background-color: #e76c1f;
   width: 100%;
@@ -276,10 +196,9 @@ logo-copyright {
   display: flex;
 }
 
-.add-basket {
-  width: 99px;
-
-  font-family: "Palanquin", sans-serif;
-  font-weight: 600;
-  font-size: 16px;
+.bi-plus,
+.bi-dash {
+  cursor: pointer;
+  width: 40px;
+  background-color: none;
 }

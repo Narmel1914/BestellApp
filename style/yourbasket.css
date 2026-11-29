@@ -2,13 +2,17 @@
   border: 1px solid #363534;
   background-color: #363534;
   width: 435px;
-  height: auto;
+  height: 604px;
+  flex-shrink: 0;
   border-top-left-radius: 30px;
   border-bottom-left-radius: 30px;
   display: flex;
   flex-direction: column;
   gap: 10px;
-  /*justify-content: space-between;*/
+  position: sticky;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
 }
 .title-your-basket {
   display: flex;
@@ -20,6 +24,7 @@
   font-family: "Palanquin", sans-serif;
   font-weight: 700;
   font-size: 32px;
+  text-wrap: wrap;
 }
 .burger-categorie-basket {
   width: 310px;
@@ -64,6 +69,11 @@
   height: 294px;*/
   display: flex; /* when choice is start display: none*/
   flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  transform: translateY(10px);
+  gap: 30px;
+  margin: 0 40px;
 }
 .text-empty {
   font-family: "Palanquin", sans-serif;
@@ -72,7 +82,7 @@
   text-align: justify;
 }
 .text-empty > h5 {
-  text-align: center;
+  text-align: justify;
 }
 .empty-cat {
   width: 128px;

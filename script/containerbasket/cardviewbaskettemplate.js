@@ -10,7 +10,7 @@ function renderBackBurgerWarenkorb(ArrObj, ID) {
         
                 <div class="add-remove-items">
                     <div class="remove-choice">
-                        <button id="remove-black-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'black-burger')">
+                        <button id="remove-black-burger-${ID}" type="button" class="btn-icon" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'black-burger')">
                         
                             <i class="bi-dash" aria-hidden="true"></i>
                         
@@ -19,14 +19,14 @@ function renderBackBurgerWarenkorb(ArrObj, ID) {
                     <div id="total-amount-order-burger-${ID}" class="total-amount"></div>
 
                     <div class="add-choice">
-                        <button id="add-black-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add to basket" onclick="increaseOrderBasket(${ID}, 'black-burger')">
+                        <button id="add-black-burger-${ID}" type="button" class="btn-icon" aria-label="Add to basket" onclick="increaseOrderBasket(${ID}, 'black-burger')">
                         
                             <i class="bi-plus" aria-hidden="false"></i>
                         
                         </button>
                     </div>
 
-                    <div id="price-${ID}">${Number(ArrObj.price).toFixed(2).replace(".", ",")} €</div>
+                    <div id="price-${ID}" class="price">${Number(ArrObj.price).toFixed(2).replace(".", ",")} €</div>
                 </div>
             
             </div> 

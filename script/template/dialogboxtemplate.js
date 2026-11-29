@@ -1,14 +1,15 @@
-function renderDialogueTemplate() {
-    return /*html*/`
+function renderDialogueTemplate(ID) {
+  return /*html*/`
       <div class="dialog-content">
             <div class="dialog-actions">
               <button
                 type="button"
                 class="dialog-btn-confirm"
-                id="dialog-confirm"
+                id="dialog-confirm-${ID}"
               >
-                Confirmer
+                X
               </button>
+               <!-- <button type="button" class="btn_close" id="btn_close" aria-label="Close">x</button> -->
               <div class="logo-car-confirmed-text">
                 <div class="img-car-order">
                   <img
@@ -17,7 +18,7 @@ function renderDialogueTemplate() {
                   />
                 </div>
                 <div class="confirmed-text">
-                  <h3>Orderconfirmed !</h3>
+                  <h3>Order confirmed !</h3>
                   <h4>Your food is on the way!</h4>
                 </div>
               </div>

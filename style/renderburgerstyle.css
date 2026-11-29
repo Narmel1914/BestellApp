@@ -3,50 +3,62 @@
   flex-direction: column;
   justify-items: center;
   align-self: center;
-  width: 713px;
-  height: 612px;
+  width: 700px;
+  height: 500px;
+  gap: 10px;
+  /*height: 612px;
   gap: 16px;
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;*/
 }
-
+.box-burger {
+  width: 469px;
+  height: 107px;
+  display: flex;
+  justify-content: space-between;
+  align-content: space-between;
+}
+.title-content-burger {
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+}
 .single-menu-burger {
   background-color: #fdeadc;
   display: flex;
   flex-direction: row;
   height: 141px;
-  width: 715px;
-  border-radius: 5px;
+  width: 713px;
+  border-radius: 12px;
   align-items: center;
   align-content: space-between;
-  gap: 10px;
+  padding: 10px 10px;
+  margin: 0;
+  gap: 2px;
 }
 
 .price-addOrder {
   background-color: #fdeadc;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 50px;
+  width: 93px;
 }
-
-.h2 h2 {
+.single-menu-burger .price-addOrder > div:first-child {
   font-family: "Palanquin", sans-serif;
-  font-style: Bold;
-  font-size: 20px;
-  color: #363534;
+  font-size: 24px;
+  font-weight: 600;
+  color: black;
+  white-space: nowrap;
 }
-.h6 h6 {
-  font-family: "Palanquin", sans-serif;
-  color: #363534;
-  font-size: 16px;
-}
-
+/*
 button {
   cursor: pointer;
   color: black;
   background-color: white;
   font-size: 24px;
-  font-weight: 400;
+  font-weight: 600;
 }
 
 .order-into-basket {
@@ -55,29 +67,7 @@ button {
   justify-content: space-between;
   gap: 150px;
 }
-/*
-.bi-plus::before {
-  content: "\f4fe";
-}
 
-button {
-  cursor: pointer;
-  background-color: #fdeadc;
-}
-*/
-.add-remove-items {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-content: space-between;
-}
-.total-amount {
-  display: flex;
-  text-align: center;
-  color: #363534;
-  font-size: 16px;
-  font-weight: bold;
-}
 /*
 [type="submit"]:not(:disabled),
 button:not(:disabled) {
@@ -86,18 +76,79 @@ button:not(:disabled) {
 }*/
 /*background-color: #fdeadc;*/
 #amount-buger-to-basket {
-  display: none;
+  display: flex;
 }
-h4 .h4 {
+#name-burger {
   font-family: "Palanquin";
-  font-weight: 600;
-  font-style: SemiBold;
+  font-weight: 700;
+  text-align: left;
   font-size: 24px;
-
-  line-height: 100%;
-  letter-spacing: 0%;
   color: #363534;
+  line-height: 1.2;
+}
+
+#burger-description {
+  font-family: "Palanquin", sans-serif;
+  color: #363534;
+  font-size: 16px;
+  text-wrap: wrap;
+  white-space: normal;
+}
+
+.add-basket {
+  font-family: "Palanquin", sans-serif;
+  font-weight: 900;
+  font-size: 14px;
+  text-wrap: nowrap;
+}
+.price {
+  width: 74px;
+  font-family: "Palanquin", sans-serif;
+  font-weight: 900;
+  font-size: 14px;
+  display: flex;
+}
+.burger-categorie {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-items: center;
+  gap: 10px;
+  background-color: #e76c1f;
+  height: 60px;
+  width: 100%;
+}
+
+.burger {
+  color: white;
+  font-family: "Palanquin", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  display: flex;
+  text-align: left;
+  align-items: flex-start;
+  display: flex;
+  align-items: center;
+}
+
+.img-burger-categorie {
+  width: 70px;
+  height: 81px;
+  transform: translateY(-9px);
+}
+.img-order {
+  flex-shrink: 0;
+}
+.rattin-quote {
+  display: flex;
 }
 .menu-basket-wrapper {
   display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  gap: 10px;
+  margin-top: 75px;
+  height: 450px;
 }

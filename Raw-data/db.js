@@ -110,38 +110,4 @@ const Salad =
 
 let arrDishes = [burger_sandwiches, pizza_30cm, Salad];// array object of Json
 
-//console.log(arrDishes[0]); // 3
-/* test
-for (let i = 1; i < arrDishes.length - 3; i++) {
-    let categorie = arrDishes[i];
-    for (let j = 0; j < categorie.length; j++) {
-        const elt = categorie[j];
-        console.log(elt.name);
-        console.log(elt.image);
-        console.log(elt.amount + 2);
-    }
-}
 
-for (let i = 2; i < arrDishes.length; i++) {
-    let categorie = arrDishes[i];
-    for (let j = 0; j < categorie.length; j++) {
-        const elt = categorie[j];
-        console.log(elt.name);
-        console.log(elt.image);
-        console.log(elt.amount + 2);
-    }
-} 
-
-
-
-for (let i = 0; i < arrDishes.length - 2; i++) {
-    let categorie = arrDishes[i];
-    for (let j = 0; j < categorie.length; j++) {
-        const elt = categorie[j];
-        console.log(elt.name);
-        console.log(elt.price);
-        console.log(elt.amount + 1);
-        console.log("sum${ij}", elt.price * (elt.amount + 1));
-    }
-}
-    */

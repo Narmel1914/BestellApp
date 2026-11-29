@@ -30,7 +30,7 @@ function sumOrder(ID) {
                 <span class="submit-label">Buy now</span>
             </div>
             <div class="confirm-order">
-                <button id="confirm-order-${ID}" class="submit-payement" type="button"></button>
+                <button id="confirm-order-${ID}" class="submit-payement" type="button" ></button>
             </div>
             </div>
         </div>
@@ -40,10 +40,38 @@ function sumOrder(ID) {
 
 
 function submitPayment(ID) {
+
+
     const total = document.getElementById("amount-by-price-with-fee-" + ID);
-    console.log('total:', total.textContent);
-
-    const confirm_order = document.getElementById("confirm-order-" + ID);
-    confirm_order.innerHTML = `${total.textContent.trim()}`;
-
+    //console.log('total:', total.textContent);
+    if (total.textContent === null) return;
+    getInfoDialog(ID);
 }
+
+
+function getInfoDialog(ID) {
+    const dialog = document.getElementById("payment-dialog");
+    if (dialog === null) return;
+
+    dialog.innerHTML = renderDialogueTemplate(ID);
+
+    const confirmBtn = document.getElementById("dialog-confirm-" + ID);
+    if (confirmBtn === null) return;
+
+    confirmBtn.addEventListener("click", function () {
+        closeConfirmationDialog(ID);
+    });
+    dialog.showModal();
+}
+
+
+function closeConfirmationDialog(ID) {
+    const dialog = document.getElementById("payment-dialog");
+    dialog.close();
+}
+
+
+
+
+
+

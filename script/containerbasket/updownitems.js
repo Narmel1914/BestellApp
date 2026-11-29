@@ -222,7 +222,12 @@ function increaseOrderBasket(ID, productType) {
     if (total_order !== null) {
         total_order.textContent = totalFormate;
     }
-    submitPayment(ID);
+
+    const confirmBtn = document.getElementById("confirm-order-" + ID);
+    if (confirmBtn !== null) {
+        const totalForButton = totalFormate.replace(/\s*€/, "€");
+        confirmBtn.textContent = `(${totalForButton})`;
+    }
 
 }
 
@@ -531,6 +536,12 @@ function decreaseOrdertoBasket(ID, productType) {
     if (total_order !== null) {
         total_order.textContent = totalFormate;
     }
-    submitPayment(ID);
+    const confirmBtn = document.getElementById("confirm-order-" + ID);
+    if (confirmBtn !== null) {
+        const totalForButton = totalFormate.replace(/\s*€/, "€");
+        confirmBtn.textContent = `(${totalForButton})`;
+    }
+
+
 }
 

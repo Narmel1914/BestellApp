@@ -1,0 +1,61 @@
+@media screen and (min-width: 1920px) {
+  header {
+    padding: 0px max(120px, calc(50% - 720px));
+  }
+
+  footer {
+    padding: 0px max(120px, calc(50% - 720px));
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  main {
+    padding: 0px max(50px, calc(50% - 720px));
+  }
+}
+@media screen and (min-width: 1170px) {
+  html {
+    width: 100%;
+  }
+  main {
+    padding: 0px max(50px, calc(50% - 720px));
+  }
+  header {
+    display: flex;
+
+    width: 1000px;
+  }
+  .basket-content {
+    width: 300px;
+    height: 604px;
+  }
+  .menu-basket-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media (max-width: 600px) {
+  .single-menu-burger {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .single-menu-burger .img-order {
+    width: 100%;
+    height: 160px;
+  }
+
+  .single-menu-burger .price-addOrder {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .single-menu-burger .btn-icon {
+    width: 100%;
+  }
+}

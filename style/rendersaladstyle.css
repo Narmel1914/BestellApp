@@ -1,44 +1,100 @@
 .salad {
   display: flex;
   flex-direction: column;
-  justify-items: center;
-  align-self: center;
-  width: 713px;
-  height: 612px;
+  justify-items: left;
+  /*max-width: 100%; 713px;*/
   gap: 16px;
-  margin-top: 10px;
-  margin-bottom: 10px;
-}
 
+  color: white;
+  font-family: "Palanquin", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+}
+.box-pizza {
+  display: flex;
+  justify-content: space-between;
+  align-content: space-between;
+  flex-direction: row;
+}
+.title-content-salad {
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+  justify-content: flex-start;
+  max-width: 90%;
+}
 .single-menu-salad {
   background-color: #fdeadc;
   display: flex;
   flex-direction: row;
-  height: 141px;
-  width: 715px;
-  border-radius: 5px;
+  max-height: 141px;
+  max-width: 713px;
+  border-radius: 12px;
+  width: 100%;
+  overflow: hidden;
   align-items: center;
   align-content: space-between;
+  padding: 10px 10px;
   gap: 10px;
 }
 
-.price-addOrder {
+.img-order-salad img {
+  width: 207px;
+  height: 121px;
+
+  object-fit: cover;
+  display: flex;
+}
+
+.price-addOrder-salad {
   background-color: #fdeadc;
   display: flex;
   flex-direction: column;
+  align-content: space-between;
   gap: 50px;
+  width: 93px;
+  font-family: "Palanquin", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: black;
+  white-space: nowrap;
+}
+.single-menu-salad .btn-icon {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-family: "Palanquin", sans-serif;
+  font-size: 14px;
+  font-style: italic; /* Texte en italique comme sur l'image */
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
 }
 
-.h2 h2 {
+#name-salad {
   font-family: "Palanquin", sans-serif;
-  font-style: Bold;
-  font-size: 20px;
+  font-weight: 700;
+  text-align: left;
+  font-size: 24px;
   color: #363534;
+  line-height: 1.2;
+  margin: 0;
 }
-.h6 h6 {
+
+#salad-description {
   font-family: "Palanquin", sans-serif;
   color: #363534;
   font-size: 16px;
+  word-break: break-word;
+}
+.add-choice-salad {
+  display: flex;
+  align-items: center;
 }
 button {
   cursor: pointer;
@@ -51,4 +107,22 @@ button {
 
 .menu-salad-wrapper {
   display: flex;
+}
+.salad-categorie {
+  display: flex;
+  flex-direction: row;
+  gap: 1px;
+  background-color: #e76c1f;
+  color: white;
+  height: 60px;
+}
+
+.img-salad-categorie {
+  width: 70px;
+  height: 81px;
+  transform: translateY(-10px);
+}
+
+.img-order {
+  flex-shrink: 0;
 }

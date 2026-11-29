@@ -20,8 +20,17 @@ body {
 }
 .header-wrapper {
   background-color: #e76c1f;
+  display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
+  width: 100%;
+
+  margin: 0 auto;
+  padding: 15px 30px;
+  box-sizing: border-box;
+}
+.burger-menu-content {
+  display: flex;
 }
 header {
   display: flex;

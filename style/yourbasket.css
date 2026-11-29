@@ -8,11 +8,12 @@
   border-bottom-left-radius: 30px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  position: sticky;
+  padding: 0 1px;
+
+  /*position: sticky;
   top: 0;
   left: 0;
-  overflow-y: auto;
+ overflow-y: auto;*/
 }
 .title-your-basket {
   display: flex;
@@ -71,7 +72,7 @@
   flex-direction: column;
   justify-content: center;
   align-content: center;
-  transform: translateY(10px);
+  transform: translateY(50px);
   gap: 30px;
   margin: 0 40px;
 }
@@ -107,7 +108,6 @@
 .title-content-pizza-to-basket {
   display: flex;
   flex-direction: row;
-
   gap: 3px;
 }
 
@@ -160,4 +160,9 @@
   border: none;
   justify-content: center;
   cursor: pointer;
+}
+.amound-price-basket {
+  display: flex;
+
+  flex-direction: column;
 }

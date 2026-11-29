@@ -4,11 +4,12 @@
   justify-items: left;
   /*max-width: 100%; 713px;*/
   gap: 16px;
-
   color: white;
   font-family: "Palanquin", sans-serif;
   font-weight: 700;
   font-size: 40px;
+
+  position: relative;
 }
 .box-pizza {
   display: flex;
@@ -107,6 +108,10 @@ button {
 
 .menu-salad-wrapper {
   display: flex;
+  width: 1440px;
+  padding-right: 570px;
+  margin-bottom: 50px;
+  margin-top: 50px;
 }
 .salad-categorie {
   display: flex;
@@ -125,4 +130,11 @@ button {
 
 .img-order {
   flex-shrink: 0;
+}
+.img-cat3 {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  position: absolute;
+  transform: translateX(470px);
 }

@@ -3,13 +3,15 @@
   flex-direction: column;
   justify-items: center;
   align-self: center;
-  width: 700px;
-  height: 500px;
-  gap: 10px;
+  margin: 30px 0;
+  gap: 16px;
   /*height: 612px;
   gap: 16px;
   margin-top: 20px;
-  margin-bottom: 20px;*/
+  margin-bottom: 20px;
+   width: 700px;
+  height: 500px;
+  */
 }
 .box-burger {
   width: 469px;
@@ -136,12 +138,11 @@ button:not(:disabled) {
   height: 81px;
   transform: translateY(-9px);
 }
-.img-order {
-  flex-shrink: 0;
-}
+
 .rattin-quote {
   display: flex;
 }
+/*
 .menu-basket-wrapper {
   display: flex;
   flex-direction: row;
@@ -151,11 +152,9 @@ button:not(:disabled) {
   padding-right: 235px;
   padding-left: 235px;
   gap: 50px;
-}
+}*/
 .img-cat1 {
   display: flex;
   flex-direction: row;
   gap: 20px;
-  position: absolute;
-  transform: translateX(550px);
 }

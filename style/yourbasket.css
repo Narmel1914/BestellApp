@@ -3,18 +3,33 @@
   background-color: #363534;
   width: 435px;
   height: 604px;
-  flex-shrink: 0;
   border-top-left-radius: 30px;
   border-bottom-left-radius: 30px;
   display: flex;
   flex-direction: column;
-  padding: 0 1px;
-
+  /*transform: translateY(-670px);*/
+  position: sticky;
+  top: 0;
+  right: 0;
+  /*right: 0;*/
   /*position: sticky;
   top: 0;
   left: 0;
  overflow-y: auto;*/
 }
+.amount-price-basket {
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+}
+.all-basket {
+  width: 380px;
+  height: 300px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
 .title-your-basket {
   display: flex;
   color: white;

@@ -144,19 +144,6 @@ header {
   color: #726d6d;
 }
 
-.amount-price-basket {
-  display: flex;
-  flex-direction: column;
-  align-content: space-between;
-}
-.all-basket {
-  width: 380px;
-  height: 300px;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-}
-
 .btn-icon {
   /*background-color: white;*/
   width: 99px;
@@ -233,3 +220,23 @@ logo-copyright {
   width: 40px;
   background-color: none;
 }
+.menu-catalogue {
+  display: flex;
+  flex-direction: column;
+  max-width: 1440px;
+  height: auto;
+}
+
+.all-3-categorie {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+/*
+.all-3-categorie-wrapper {
+  display: flex;
+  align-content: flex-start;
+}*/

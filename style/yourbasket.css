@@ -85,7 +85,7 @@
 .text-empty > h5 {
   text-align: justify;
 }
-.empty-cat {
+.empty-basket {
   width: 128px;
   height: 129px;
   top: 165px;
@@ -165,4 +165,20 @@
   display: flex;
 
   flex-direction: column;
+}
+.basket {
+  background-color: #e76c1f;
+  color: white;
+  position: relative;
+  border-radius: 50px;
+  font-size: 1.5rem;
+  display: flex;
+}
+.basket:hover {
+  background-color: #e76c1f;
+}
+.amount-item {
+  position: absolute;
+  top: 0;
+  right: 0;
 }

@@ -123,7 +123,7 @@ button {
 .menu-pizza-wrapper {
   display: flex;
   width: 1440px;
-  padding-right: 570px;
+  padding-right: 520px;
   margin-bottom: 50px;
   margin-top: 50px;
 }
@@ -160,5 +160,5 @@ button {
   flex-direction: row;
   gap: 20px;
   position: absolute;
-  transform: translateX(470px);
+  transform: translateX(550px);
 }

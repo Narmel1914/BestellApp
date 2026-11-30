@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   justify-items: left;
-  /*max-width: 100%; 713px;*/
+  max-width: 713px;
   gap: 16px;
   color: white;
   font-family: "Palanquin", sans-serif;
@@ -108,8 +108,9 @@ button {
 
 .menu-salad-wrapper {
   display: flex;
-  width: 1440px;
-  padding-right: 570px;
+  max-width: 1440px;
+  align-items: center;
+  padding-right: 520px;
   margin-bottom: 50px;
   margin-top: 50px;
 }
@@ -136,5 +137,5 @@ button {
   flex-direction: row;
   gap: 20px;
   position: absolute;
-  transform: translateX(470px);
+  transform: translateX(550px);
 }

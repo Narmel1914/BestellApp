@@ -13,7 +13,7 @@
 }
 .box-burger {
   width: 469px;
-  height: 107px;
+  height: auto;
   display: flex;
   justify-content: space-between;
   align-content: space-between;
@@ -147,13 +147,15 @@ button:not(:disabled) {
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  width: 1440px;
-  gap: 10px;
+  max-width: 1440px;
+  padding-right: 235px;
+  padding-left: 235px;
+  gap: 50px;
 }
 .img-cat1 {
   display: flex;
   flex-direction: row;
   gap: 20px;
   position: absolute;
-  transform: translateX(470px);
+  transform: translateX(550px);
 }

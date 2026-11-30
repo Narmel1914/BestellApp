@@ -9,6 +9,7 @@ function increaseOrderBasket(ID, productType) {
             const quantity_order = document.getElementById("amount-black-burger-to-basket-" + ID);
             let amount = Number(quantity_order.textContent);
             amount = amount + 1;
+            numberItemIntoBasket(ID);
             quantity_order.textContent = amount;
             burger_sandwiches[ID].amount = amount;
 
@@ -25,6 +26,7 @@ function increaseOrderBasket(ID, productType) {
             const quantity_order = document.getElementById("amount-meat-burger-to-basket-" + ID);
             let amount = Number(quantity_order.textContent);
             amount = amount + 1;
+            numberItemIntoBasket(ID);
             quantity_order.textContent = amount;
             burger_sandwiches[ID].amount = amount;
 
@@ -41,6 +43,7 @@ function increaseOrderBasket(ID, productType) {
             const quantity_order = document.getElementById("amount-red-burger-to-basket-" + ID);
             let amount = Number(quantity_order.textContent);
             amount = amount + 1;
+            numberItemIntoBasket(ID);
             quantity_order.textContent = amount;
             burger_sandwiches[ID].amount = amount;
 
@@ -57,6 +60,7 @@ function increaseOrderBasket(ID, productType) {
             const quantity_order = document.getElementById("amount-chicken-burger-to-basket-" + ID);
             let amount = Number(quantity_order.textContent);
             amount = amount + 1;
+            numberItemIntoBasket(ID);
             quantity_order.textContent = amount;
             burger_sandwiches[ID].amount = amount;
 

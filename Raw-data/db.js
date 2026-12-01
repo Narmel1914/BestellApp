@@ -69,7 +69,7 @@ const pizza_30cm =
         },
     ];
 
-const Salad =
+const salad =
     [
         {
             name: "Warm beef arugula salad",
@@ -108,6 +108,6 @@ const Salad =
     ];
 
 
-let arrDishes = [burger_sandwiches, pizza_30cm, Salad];// array object of Json
+let arrDishes = [burger_sandwiches, pizza_30cm, salad];// array object of Json
 
 

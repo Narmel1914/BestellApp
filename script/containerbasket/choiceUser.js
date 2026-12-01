@@ -180,12 +180,12 @@ function getWarmBeefootBasket(ID) {
         return;
     }
 
-    for (let i = 0; i < pizza_30cm.length; i++) {
+    for (let i = 0; i < salad.length; i++) {
         if (i === ID) {
             const warm_salad = document.getElementById("add-warm-salad-" + ID);
             if (warm_salad !== null) return;
 
-            basket.innerHTML += renderWarmBeeWarenkorb(Salad[i], ID);
+            basket.innerHTML += renderWarmBeeWarenkorb(salad[i], ID);
             break;
         }
 
@@ -201,12 +201,12 @@ function getMiniGreentoBasket(ID) {
         return;
     }
 
-    for (let i = 0; i < pizza_30cm.length; i++) {
+    for (let i = 0; i < salad.length; i++) {
         if (i === ID) {
             const mini_salad = document.getElementById("add-mini-salad-" + ID);
             if (mini_salad !== null) return;
 
-            basket.innerHTML += renderMiniGreenWarenkorb(Salad[i], ID);
+            basket.innerHTML += renderMiniGreenWarenkorb(salad[i], ID);
             break;
         }
 
@@ -228,7 +228,7 @@ function getSaladSeeFoodtoBasket(ID) {
             const food_salad = document.getElementById("add-food-salad-" + ID);
             if (food_salad !== null) return;
 
-            basket.innerHTML += renderSeeFoodWarenkorb(Salad[i], ID);
+            basket.innerHTML += renderSeeFoodWarenkorb(salad[i], ID);
             break;
         }
 
@@ -245,12 +245,12 @@ function getVeganSaladTofutoBasket(ID) {
         return;
     }
 
-    for (let i = 0; i < pizza_30cm.length; i++) {
+    for (let i = 0; i < salad.length; i++) {
         if (i === ID) {
             const tofu_salad = document.getElementById("add-tofu-salad-" + ID);
             if (tofu_salad !== null) return;
 
-            basket.innerHTML += renderVeganSaladTofu(Salad[i], ID);
+            basket.innerHTML += renderVeganSaladTofu(salad[i], ID);
             break;
         }
 

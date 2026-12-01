@@ -11,8 +11,8 @@ function getPizzaPrice(ID) {
     return pizza_30cm[ID].price;
 }
 
-function getSaladPrice(ID) {
-    return Salad[ID].price;
+function getsaladPrice(ID) {
+    return salad[ID].price;
 }
 
 
@@ -32,17 +32,17 @@ function subtotalPizzas() {
     return total;
 }
 
-function subtotalSalads() {
+function subtotalsalads() {
     let total = 0;
-    for (let i = 0; i < Salad.length; i++) {
-        total = total + (Salad[i].price * Salad[i].amount);
+    for (let i = 0; i < salad.length; i++) {
+        total = total + (salad[i].price * salad[i].amount);
     }
     return total;
 }
 
 
 function subtotalGlobal() {
-    return subtotalBurgers() + subtotalPizzas() + subtotalSalads();
+    return subtotalBurgers() + subtotalPizzas() + subtotalsalads();
 }
 
 function totalGlobal() {

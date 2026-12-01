@@ -1,304 +1,983 @@
 @media screen and (min-width: 1440px) and (max-width: 1920px) {
   header {
-    padding: 64px max(16px, calc(50% - 720px));
+    width: 375px;
+    /* padding: 64px max(16px, calc(50% - 720px));*/
+    display: flex;
+    align-items: center;
+  }
+  .header-wrapper {
+    max-width: 375px;
+    width: 100%;
+    display: flex;
+    justify-self: center;
+  }
+  .img-bestellApp {
+    height: 38px;
+    width: 92px;
+    gap: 4px;
+    display: flex;
+  }
+  .img-pub {
+    max-width: 343px;
+    height: 346px;
+    margin-top: 170px;
+    opacity: 1;
+    border-radius: 16px;
+    display: flex;
+    transform: translateY(-80px);
   }
 
-  footer {
-    padding: 64px max(16px, calc(50% - 720px));
-  }
-  .menu-basket-wrapper {
-    max-width: 335px;
+  .burger-icon {
+    border-radius: 20px;
+    width: 120px;
+    height: 120px;
+    opacity: 1;
+    border-width: 13px;
   }
   .landing-section {
     background-position: center;
-    max-width: 1440px;
+    max-width: 343px;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
   }
-
-  .img-bestellApp {
-    height: 40px;
-    width: auto;
-  }
-
-  .burger-menu-content img {
-    height: 30px;
-    width: auto;
-  }
-  /*
-  .menu-basket-wrapper {
-    flex-direction: column-reverse;
-  }
-*/
-  .header-wrapped {
-    padding: auto;
-    max-width: 1440px;
-    transform: translateX(15px);
-  }
-
-  .landing-section {
-    max-width: 1440px;
-  }
-
-  .heroe-section-content {
-    max-width: 1440px;
-  }
-
-  .img-pub {
+  .menu-catalogue {
+    max-width: 375px;
     width: 100%;
   }
-
-  .menu-pizza-wrapper {
-    max-width: 1440px;
-    margin-bottom: 50px;
-    margin-top: 50px;
-    padding-right: 30px;
+  .heroe-section-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 343px;
+    height: auto;
   }
-
-  .menu-salad-wrapper {
-    padding-right: 500px;
-    margin-bottom: 50px;
-    margin-top: 50px;
-    padding-right: 30px;
-  }
-
-  .burger-menu-content {
-    display: none;
-  }
-}
-
-@media screen and (min-width: 1200px) and (max-width: 1440px) {
-  header {
-    padding: 64px max(16px, calc(50% - 720px));
+  .sublanding-section {
+    width: 120px;
+    height: 120px;
+    display: flex;
   }
 
   footer {
-    padding: 64px max(16px, calc(50% - 720px));
-  }
-
-  .img-pub {
-    width: 343px;
-    height: 346px;
-    padding: 0 max(0px, calc(50% - 720px));
-  }
-  .burger-icon {
-    width: 120px;
-    height: 120px;
-    border-radius: 60px;
-    margin-bottom: 40px;
-  }
-  .sublanding-section {
-    transform: translateX(50px);
-    transform: translateY(-70px);
-
-    /* width: 200px; */
-    /* height: 200px; */
-  }
-  .header-wrapper {
-    width: 1200px;
+    max-width: 375px;
+    height: 128px;
+    /* padding: 64px max(16px, calc(50% - 720px));*/
     display: flex;
     align-items: center;
-    justify-content: center;
-  }
-
-  .img-bestellApp {
-    height: 40px;
-    width: auto;
-  }
-
-  .burger-menu-content img {
-    height: 30px;
-    width: auto;
-  }
-
-  .menu-basket-wrapper {
-    flex-direction: column-reverse;
-  }
-
-  .heroe-section-content {
-    width: auto;
-  }
-
-  .header-wrapper {
-    width: 1440px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .menu-basket-wrapper {
-    max-width: 1200px;
-  }
-
-  .menu-salad-wrapper {
-    max-width: 1200px;
-    padding: 0 120px;
-  }
-
-  .menu-pizza-wrapper {
-    max-width: 1200px;
-    padding: 0 120px;
-  }
-
-  .burger-menu-content {
-    display: none;
-  }
-
-  .img-pub {
-    max-width: 1200px;
-    padding: 0 max(0px, calc(50% - 720px));
-    /*padding: 0 235px;
-    height: 508px; */
-  }
-  .single-menu-burger {
-    flex-direction: column;
-    align-content: space-between;
-    height: 270px; /*     1037px; */
-    width: 335px;
-    gap: 30px;
-  }
-
-  .box-burger {
-    width: 335px;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-  }
-  .price-addOrder {
-    flex-direction: row;
-    justify-content: space-between;
-    width: 315px;
-    height: 46px;
-  }
-  .menu-basket-wrapper {
-    gap: 30px;
   }
   .footer-wrapper {
     display: flex;
+    flex-direction: column-reverse;
+  }
+  .footer-content {
+    display: flex;
     flex-direction: row;
+    width: 375px;
+    height: 128px;
+    gap: 12px;
+  }
+  .footer-profile {
+    display: flex;
+    flex-direction: row;
+  }
+  .burger-menu-content {
+    display: none;
+  }
+  .all-3-categorie {
+    max-width: 375px;
+
+    height: auto;
+    padding: 0 max(120px, calc(50% - 720px));
+    display: flex;
+  }
+
+  .basket-content {
+    padding: 64px max(16px, calc(50% - 720px));
+    display: none;
+  }
+
+  .img-cat1 {
+    width: 375px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-40px);
+    gap: 2px;
+  }
+  .img-cat2 {
+    width: 375px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-40px);
+    gap: 2px;
+  }
+  .img-cat3 {
+    width: 375px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-40px);
+    gap: 2px;
+  }
+  .burger-categorie {
+    display: flex;
+    width: 375px;
+    position: sticky;
+    top: 20px;
+    left: 0;
+    z-index: 10;
+  }
+  .pizza-categorie {
+    display: flex;
+    width: 375px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 10;
+  }
+  .salad-categorie {
+    display: flex;
+    width: 375px;
+  }
+  .restaurant-wrapper {
+    max-width: 375px;
+  }
+  .restaurant-wrapper-content {
+    flex-direction: column-reverse;
+  }
+  .burger-sandwiche {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+    margin-bottom: 100px;
+  }
+
+  .pizza_30cm {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+  }
+  .salad {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+    justify-self: center;
+  }
+  .single-menu-burger {
+    flex-direction: column;
+    height: auto;
+    width: 335px;
+    align-items: center;
+    justify-self: center;
+    margin: 10px;
+  }
+  .single-menu-pizza {
+    flex-direction: column;
+    height: auto;
+    width: 335px;
+    align-items: center;
+    justify-self: center;
+    margin: 10px;
+  }
+  .single-menu-salad {
+    flex-direction: column;
+    height: auto;
+    width: 335px;
+    align-items: center;
+    justify-self: center;
+    margin: 10px;
+  }
+  .box-pizza {
+    width: 335px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .box-burger {
+    width: 335px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .box-salad {
+    width: 335px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .price-addOrder {
+    background-color: #fdeadc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 60px;
+    width: 315px;
+    align-content: flex-start;
+  }
+  .price-addOrder-salad {
+    background-color: #fdeadc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 315px;
+    align-content: flex-start;
+  }
+  #name-pizza {
+    width: 315px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #name-burger {
+    width: 315px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #name-salad {
+    width: 315px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #pizza-description {
+    width: 314px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  #burger-description {
+    width: 314px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  #salad-description {
+    width: 314px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  .img-oder {
+    width: 315px;
+    height: 88px;
+    transform: translateY(-10px);
+  }
+  .img {
+    width: 315px;
+    height: 88px;
+  }
+
+  .single-menu-burger .price-addOrder > div:first-child {
+    font-family: "Palanquin", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    white-space: nowrap;
+  }
+
+  .single-menu-burger .price-addOrder > div:first-child {
+    text-align: left;
+  }
+  .burger {
+    font-size: 32px;
+    display: flex;
+    text-align: left;
+    align-items: flex-start;
+    display: flex;
+    align-items: center;
+  }
+  .img-burger-categorie {
+    width: 58px;
+    height: 60px;
+    display: flex;
+  }
+  .img-burger-categorie {
+    width: 70px;
+    height: 81px;
+  }
+}
+
+@media screen and (min-width: 733px) and (max-width: 1439px) {
+  header {
+    width: 375px;
+
+    display: flex;
+    align-items: center;
+  }
+  .header-wrapper {
+    width: 375px;
+
+    display: flex;
+    justify-self: center;
+  }
+  .img-bestellApp {
+    height: 38px;
+    width: 92px;
+    gap: 4px;
+    display: flex;
+  }
+  .img-pub {
+    max-width: 343px;
+    height: 346px;
+    margin-top: 170px;
+    opacity: 1;
+    border-radius: 16px;
+    display: flex;
+    transform: translateY(-80px);
+  }
+
+  .burger-icon {
+    border-radius: 20px;
+    width: 120px;
+    height: 120px;
+    opacity: 1;
+    border-width: 13px;
+  }
+  .landing-section {
+    background-position: center;
+    max-width: 343px;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+  }
+  .menu-catalogue {
+    max-width: 375px;
+    width: 100%;
+  }
+  .heroe-section-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 343px;
+    height: auto;
+  }
+  .sublanding-section {
+    width: 120px;
+    height: 120px;
+    display: flex;
+  }
+
+  footer {
+    max-width: 375px;
+    height: 128px;
+    /* padding: 64px max(16px, calc(50% - 720px));*/
+    display: flex;
+    align-items: center;
+  }
+  .footer-wrapper {
+    display: flex;
+    flex-direction: column;
   }
   .footer-content {
     display: flex;
     flex-direction: column-reverse;
     width: 375px;
     height: 128px;
-    gap: 12px;
+    gap: 8px;
+    transform: translateX(-110px);
   }
-
   .footer-profile {
     display: flex;
     flex-direction: row;
   }
-
-  .basket-content {
-    position: sticky;
-    top: 0;
-    right: 0;
-  }
-  .burger-sandwiche {
-    width: 335px;
-    height: auto;
-    justify-items: center;
-    align-items: center;
-    align-content: center;
-    justify-content: center;
+  .info-cookie {
     display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
-  .img-order {
-    max-width: 315px;
-    height: 86px;
-  }
-  #name-burger {
-    width: 314px;
-    height: 48px;
-    font-size: 24px;
-    display: flex;
-    text-align: left;
-    align-content: flex-start;
-  }
-
-  #burger-description {
-    width: 314px;
-    height: 38px;
-    font-size: 16px;
-    text-wrap: wrap;
-  }
-}
-
-@media screen and (min-width: 800px) and (max-width: 1199px) {
-  header {
-    max-width: 800px;
-    padding: 64px max(16px, calc(50% - 720px));
-  }
-  .img-cat1 {
-    display: flex;
-    align-self: center;
-    transform: translateX(350px);
-  }
-
-  .img-cat2 {
-    display: flex;
-    align-self: center;
-    transform: translateX(350px);
-  }
-
-  .img-cat3 {
-    display: flex;
-    align-self: center;
-    transform: translateX(350px);
-  }
-
-  .restaurant-wrapper {
-    display: flex;
-    align-self: center;
-    transform: translateY(-100px);
-
-    position: relative;
-  }
-
-  .menu-basket-wrapper {
-    flex-direction: column-reverse;
-    width: 335px;
-  }
-
-  .menu-pizza-wrapper {
-    display: flex;
-    max-width: 800px;
-    padding-right: 60px;
-    margin-bottom: 50px;
-    margin-top: 50px;
-  }
-
-  .burger-categorie {
-    display: flex;
-  }
-
   .burger-menu-content {
     display: none;
   }
-
-  .menu-salad-wrapper {
-    width: 1199px;
+  .all-3-categorie {
+    max-width: 375px;
     display: flex;
-    padding-right: 60px;
-    margin-bottom: 50px;
-    margin-top: 50px;
   }
-  .img-pub {
-    max-width: 800px;
-    padding: 0 max(0px, calc(50% - 720px));
-    /*padding: 0 235px;
-    height: 508px; */
+
+  .basket-content {
+    padding: 64px max(16px, calc(50% - 720px));
+    display: none;
+  }
+
+  .img-cat1 {
+    width: 375px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-40px);
+    gap: 2px;
+  }
+  .img-cat2 {
+    width: 375px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-40px);
+    gap: 2px;
+  }
+  .img-cat3 {
+    width: 375px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-40px);
+    gap: 2px;
+  }
+  .burger-categorie {
+    display: flex;
+    width: 375px;
+    position: sticky;
+    top: 20px;
+    left: 0;
+    z-index: 10;
+  }
+  .pizza-categorie {
+    display: flex;
+    width: 375px;
+  }
+  .salad-categorie {
+    display: flex;
+    width: 375px;
+  }
+  .restaurant-wrapper {
+    max-width: 375px;
+  }
+  .restaurant-wrapper-content {
+    flex-direction: column-reverse;
+  }
+  .burger-sandwiche {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+    margin-bottom: 100px;
+  }
+
+  .pizza_30cm {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+  }
+  .salad {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+    justify-self: center;
+  }
+  .single-menu-burger {
+    flex-direction: column;
+    height: auto;
+    width: 335px;
+    align-items: center;
+    justify-self: center;
+    margin: 10px;
+  }
+  .single-menu-pizza {
+    flex-direction: column;
+    height: auto;
+    width: 335px;
+    align-items: center;
+    justify-self: center;
+    margin: 10px;
+  }
+  .single-menu-salad {
+    flex-direction: column;
+    height: auto;
+    width: 335px;
+    align-items: center;
+    justify-self: center;
+    margin: 10px;
+  }
+  .box-pizza {
+    width: 335px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .box-burger {
+    width: 335px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .box-salad {
+    width: 335px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .price-addOrder {
+    background-color: #fdeadc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 110px;
+    width: 300px;
+    align-content: flex-start;
+  }
+  .price-addOrder-salad {
+    background-color: #fdeadc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 110px;
+    width: 315px;
+    align-content: flex-start;
+  }
+  #name-pizza {
+    width: 315px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #name-burger {
+    width: 315px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #name-salad {
+    width: 315px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #pizza-description {
+    width: 314px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  #burger-description {
+    width: 314px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  #salad-description {
+    width: 314px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  .img-oder {
+    width: 315px;
+    height: 88px;
+    transform: translateY(-10px);
+  }
+  .img {
+    width: 315px;
+    height: 88px;
+  }
+
+  .single-menu-burger .price-addOrder > div:first-child {
+    font-family: "Palanquin", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    white-space: nowrap;
+  }
+
+  .single-menu-burger .price-addOrder > div:first-child {
+    text-align: left;
+  }
+  .burger {
+    font-size: 32px;
+    display: flex;
+    text-align: left;
+    align-items: flex-start;
+    display: flex;
+    align-items: center;
+  }
+  .img-burger-categorie {
+    width: 58px;
+    height: 60px;
+    display: flex;
+  }
+  .img-burger-categorie {
+    width: 70px;
+    height: 81px;
   }
 }
-@media screen and (min-width: 600px) and (max-width: 799px) {
+
+@media screen and (min-width: 320px) and (max-width: 732px) {
   header {
-    max-width: 600px;
-    padding: 64px max(16px, calc(50% - 720px));
+    width: 300px;
+    /* padding: 64px max(16px, calc(50% - 720px));*/
+    display: flex;
+    align-items: center;
+  }
+  .Main-design-content {
+    max-width: 300px;
+
+    display: flex;
+  }
+  .header-wrapper {
+    max-width: 300px;
+
+    display: flex;
+    justify-self: center;
+  }
+  .img-bestellApp {
+    height: 38px;
+    width: 92px;
+    gap: 4px;
+    display: flex;
   }
   .img-pub {
-    max-width: 600px;
-    padding: 0 max(0px, calc(50% - 720px));
-    /*padding: 0 235px;
-    height: 508px; */
+    max-width: 300px;
+    height: 346px;
+
+    opacity: 1;
+    border-radius: 16px;
+    display: flex;
+  }
+
+  .burger-icon {
+    border-radius: 20px;
+    width: 120px;
+    height: 120px;
+    opacity: 1;
+    border-width: 13px;
+  }
+  .landing-section {
+    background-position: center;
+    width: 300px;
+
+    display: flex;
+    align-items: flex-start;
+  }
+  .menu-catalogue {
+    width: 300px;
+  }
+  .heroe-section-content {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+  }
+  .sublanding-section {
+    width: 120px;
+    height: 120px;
+    display: flex;
+  }
+
+  footer {
+    max-width: 315px;
+    height: 128px;
+
+    display: flex;
+    align-items: center;
+  }
+  .footer-wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .footer-content {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+    height: 128px;
+    gap: 12px;
+  }
+  .footer-profile {
+    display: flex;
+    flex-direction: row;
+  }
+  .burger-menu-content {
+    display: none;
+  }
+  .all-3-categorie {
+    width: 300px;
+
+    height: auto;
+
+    display: flex;
+  }
+
+  .basket-content {
+    padding: 64px max(16px, calc(50% - 720px));
+    display: none;
+  }
+
+  .img-cat1 {
+    width: 300px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+  }
+  .img-cat2 {
+    width: 300px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+  }
+  .img-cat3 {
+    width: 300px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+  }
+  .burger-categorie {
+    display: flex;
+    width: 300px;
+    position: sticky;
+    top: 20px;
+    left: 0;
+    z-index: 10;
+  }
+  .pizza-categorie {
+    display: flex;
+    width: 300px;
+  }
+  .salad-categorie {
+    display: flex;
+    width: 300px;
+  }
+  .restaurant-wrapper {
+    width: 300px;
+  }
+  .restaurant-wrapper-content {
+    flex-direction: column-reverse;
+  }
+  .burger-sandwiche {
+    width: 300px;
+  }
+
+  .pizza_30cm {
+    width: 300px;
+  }
+  .salad {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    margin: 20px 0;
+    gap: 5px;
+    align-items: center;
+    justify-self: center;
+  }
+  .single-menu-burger {
+    flex-direction: column;
+    height: auto;
+    width: 300px;
+    align-items: center;
+    justify-self: center;
+  }
+  .single-menu-pizza {
+    flex-direction: column;
+    height: auto;
+    width: 300px;
+    align-items: center;
+    justify-self: center;
+  }
+  .single-menu-salad {
+    flex-direction: column;
+    height: auto;
+    width: 300px;
+    align-items: center;
+    justify-self: center;
+  }
+  .box-pizza {
+    width: 300px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .box-burger {
+    width: 300px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .box-salad {
+    width: 300px;
+    height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  .price-addOrder {
+    background-color: #fdeadc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 110px;
+    width: 300px;
+    align-content: flex-start;
+  }
+  .price-addOrder-salad {
+    background-color: #fdeadc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 110px;
+    width: 315px;
+    align-content: flex-start;
+  }
+  #name-pizza {
+    width: 300px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #name-burger {
+    width: 300px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #name-salad {
+    width: 300px;
+    font-family: "Palanquin", sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 24px;
+    color: #363534;
+    line-height: 1.2;
+  }
+  #pizza-description {
+    width: 300px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  #burger-description {
+    width: 300px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+  }
+  #salad-description {
+    width: 300px;
+    font-family: "Palanquin", sans-serif;
+    color: #363534;
+    font-size: 16px;
+    text-wrap: wrap;
+    white-space: normal;
+  }
+  .img-oder {
+    width: 300px;
+    height: 88px;
+    transform: translateY(-10px);
+  }
+  .img {
+    width: 300px;
+    height: 88px;
+  }
+
+  .single-menu-burger .price-addOrder > div:first-child {
+    font-family: "Palanquin", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    white-space: nowrap;
+  }
+
+  .single-menu-burger .price-addOrder > div:first-child {
+    text-align: left;
+  }
+  .burger {
+    font-size: 32px;
+    display: flex;
+    text-align: left;
+    align-items: flex-start;
+    display: flex;
+    align-items: center;
+  }
+  .img-burger-categorie {
+    width: 58px;
+    height: 60px;
+    display: flex;
+  }
+  .img-burger-categorie {
+    width: 70px;
+    height: 81px;
   }
 }

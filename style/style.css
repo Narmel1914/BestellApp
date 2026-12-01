@@ -8,14 +8,20 @@
 }
 html,
 body {
+  max-width: 1440px;
   width: 100%;
+  height: 100vh;
+
+  margin-left: auto;
+  margin-right: auto;
 }
 .landing-section {
   width: 1440px;
   /**/
 }
 .main {
-  width: calc(100vh - 146px);
+  max-width: 1440px;
+  width: 100%; /*calc(100vh - 146px)*/
   height: 100vh;
   max-width: 1440px;
   margin-left: auto;
@@ -26,9 +32,9 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
-  margin: 0 auto;
-  padding: 0 235px;
+  width: 1440px;
+  padding-left: 60px;
+  padding-right: 60px;
 }
 .burger-menu-content {
   display: flex;
@@ -51,12 +57,13 @@ header {
 .heroe-section-content {
   display: flex;
   flex-direction: column;
-  width: 1440px;
+  max-width: 1440px;
+  width: 100%;
 }
 .landing-section {
   background-position: center;
-  /*height: 508px
-  max-width: 1440px;;*/
+
+  max-width: 1440px;
   width: 100%;
 
   display: flex;
@@ -64,7 +71,8 @@ header {
   flex-direction: column;
 }
 .img-pub {
-  width: 1440px;
+  max-width: 1440px;
+  width: 100%;
   /* height: 508px;*/
 }
 .sublanding-section {
@@ -111,6 +119,10 @@ header {
   font-size: 24px;
   color: #363534;
   text-align: left;
+}
+.img {
+  width: 207px;
+  height: 121;
 }
 .restaurant-rating {
   height: auto;
@@ -185,6 +197,7 @@ footer {
   gap: 72px;
   align-items: center;
   justify-items: center;
+  color: white;
 }
 
 logo-copyright {
@@ -193,6 +206,12 @@ logo-copyright {
   top: 2px;
   left: 2px;
   display: flex;
+}
+.info-cookie {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 72px;
 }
 .footer-wrapper-content {
   display: flex;
@@ -224,7 +243,7 @@ logo-copyright {
   display: flex;
   flex-direction: column;
   max-width: 1440px;
-  height: auto;
+  width: 100%;
 }
 
 .all-3-categorie {
@@ -233,10 +252,11 @@ logo-copyright {
   align-items: flex-start;
   justify-content: center;
   gap: 10px;
-  width: 100%;
 }
-/*
-.all-3-categorie-wrapper {
+/*.all-3-categorie-wrapper {
   display: flex;
-  align-content: flex-start;
 }*/
+.left-categorie {
+  display: flex;
+  flex-direction: column;
+}

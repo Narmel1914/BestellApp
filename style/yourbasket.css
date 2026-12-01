@@ -3,92 +3,25 @@
   background-color: #363534;
   width: 435px;
   height: 604px;
+  margin: 30px 30px;
   border-top-left-radius: 30px;
   border-bottom-left-radius: 30px;
   display: flex;
   flex-direction: column;
-  /*transform: translateY(-670px);*/
+  transform: translateX(-490px);
   position: sticky;
   top: 0;
   right: 0;
-  /*right: 0;*/
-  /*position: sticky;
-  top: 0;
-  left: 0;
- overflow-y: auto;*/
-}
-.amount-price-basket {
-  display: flex;
-  flex-direction: column;
-  align-content: space-between;
-}
-.all-basket {
-  width: 380px;
-  height: 300px;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-}
-
-.title-your-basket {
-  display: flex;
-  color: white;
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
-.title-your-basket > h3 {
-  font-family: "Palanquin", sans-serif;
-  font-weight: 700;
-  font-size: 32px;
-  text-wrap: wrap;
-}
-.burger-categorie-basket {
-  width: 310px;
-  height: auto;
-  gap: 10px;
-  margin-top: 10px;
-  border-radius: 20px;
-  padding: 0 15px;
-  background-color: #fdeadc;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.title-content-burger-to-basket {
-  display: flex;
-  flex-direction: row;
-  transform: translateX(30px);
-  gap: 3px;
-}
-#name-burger > h4 {
-  max-width: 320px;
-  font-size: 16px;
-  text-align: center;
-  word-break: normal;
-  display: flex;
-  align-content: center;
-  align-items: center;
-  align-self: center;
-}
-.basket-burger {
-  display: flex;
-}
-.oder-into-basket {
-  background-color: #fdeadc;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
 }
 
 .empty-basket-text {
-  /*width: 387px;
-  height: 294px;*/
-  display: flex; /* when choice is start display: none*/
   flex-direction: column;
   justify-content: center;
   align-content: center;
   transform: translateY(50px);
-  gap: 30px;
+  align-content: space-between;
+  justify-content: space-between;
+  gap: 15px;
   margin: 0 40px;
 }
 .text-empty {
@@ -100,6 +33,9 @@
 .text-empty > h5 {
   text-align: justify;
 }
+.empty-cat {
+  display: flex;
+}
 .empty-basket {
   width: 128px;
   height: 129px;
@@ -107,14 +43,36 @@
   left: 130px;
   border-radius: 5px;
 }
-
+.title-basket {
+  color: #fdeadc;
+  font-family: "Palanquin", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 32px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 25px;
+}
 .pizza-categorie-basket {
-  width: 310px;
+  width: 330px;
   height: auto;
   gap: 10px;
   margin-top: 10px;
   border-radius: 20px;
   padding: 0 15px;
+  background-color: #fdeadc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.burger-categorie-basket {
+  width: 330px;
+  height: auto;
+  gap: 10px;
+  margin-top: 10px;
+  border-radius: 20px;
+  padding: 0 10px;
   background-color: #fdeadc;
   display: flex;
   flex-direction: column;
@@ -132,7 +90,7 @@
 }
 
 .salad-categorie-basket {
-  width: 300px;
+  width: 330px;
   height: auto;
   gap: 10px;
   margin-top: 10px;
@@ -196,4 +154,14 @@
   position: absolute;
   top: 0;
   right: 0;
+}
+.all-basket {
+  width: 340px;
+  height: 300px;
+}
+.title-content-burger-to-basket {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-items: center;
 }

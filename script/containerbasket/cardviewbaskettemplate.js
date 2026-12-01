@@ -10,7 +10,7 @@ function renderBackBurgerWarenkorb(ArrObj, ID) {
         
                 <div class="add-remove-items">
                     <div class="remove-choice">
-                        <button id="remove-black-burger-${ID}" type="button" class="btn-icon" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'black-burger')">
+                        <button id="remove-black-burger-${ID}" type="button" class="btn-icon" aria-label="Remove burger" onclick="decreaseOrderBurgertoBasket(${ID}, 'black-burger')">
                         
                             <i class="bi-dash" aria-hidden="true"></i>
                         
@@ -19,7 +19,7 @@ function renderBackBurgerWarenkorb(ArrObj, ID) {
                     <div id="total-amount-order-burger-${ID}" class="total-amount"></div>
 
                     <div class="add-choice">
-                        <button id="add-black-burger-${ID}" type="button" class="btn-icon" aria-label="Add to basket" onclick="increaseOrderBasket(${ID}, 'black-burger')">
+                        <button id="add-black-burger-${ID}" type="button" class="btn-icon" aria-label="Add to basket" onclick="increaseOrderBurgerBasket(${ID}, 'black-burger')">
                         
                             <i class="bi-plus" aria-hidden="false"></i>
                         
@@ -44,7 +44,7 @@ function renderMeatBurgerWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
                 <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-meat-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'meat-burger')">
+                            <button id="remove-meat-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderBurgertoBasket(${ID}, 'meat-burger')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -53,7 +53,7 @@ function renderMeatBurgerWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-burger-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-meat-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID}, 'meat-burger')">
+                            <button id="add-meat-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBurgerBasket(${ID}, 'meat-burger')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -78,7 +78,7 @@ function renderRedBurgerWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
           <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-red-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger"onclick="decreaseOrdertoBasket(${ID}, 'red-burger')">
+                            <button id="remove-red-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger"onclick="decreaseOrderBurgertoBasket(${ID}, 'red-burger')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -87,7 +87,7 @@ function renderRedBurgerWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-burger-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-red-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID}, 'red-burger')">
+                            <button id="add-red-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBurgerBasket(${ID}, 'red-burger')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -112,7 +112,7 @@ function renderBigChickenBurgerWarenkorb(ArrObj, ID) {
            
          <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-chicken-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'chicken-burger')">
+                            <button id="remove-chicken-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderBurgertoBasket(${ID}, 'chicken-burger')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -121,7 +121,7 @@ function renderBigChickenBurgerWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-burger-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-chicken-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID},'chicken-burger')">
+                            <button id="add-chicken-burger-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBurgerBasket(${ID},'chicken-burger')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -148,7 +148,7 @@ function renderMargherittaWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
            <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-margheritta-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove pizza"  onclick="decreaseOrdertoBasket(${ID}, 'margheritta-pizza')">
+                            <button id="remove-margheritta-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove pizza"  onclick="decreaseOrderPizzatoBasket(${ID}, 'margheritta-pizza')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -157,7 +157,7 @@ function renderMargherittaWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-pizza-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-margheritta-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add pizza" onclick="increaseOrderBasket(${ID},'margheritta-pizza')">
+                            <button id="add-margheritta-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add pizza" onclick="increaseOrderPizzaBasket(${ID},'margheritta-pizza')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -181,7 +181,7 @@ function renderChorizoWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
      <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-chorizo-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'chorizo-pizza')">
+                            <button id="remove-chorizo-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderPizzatoBasket(${ID}, 'chorizo-pizza')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -190,7 +190,7 @@ function renderChorizoWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-pizza-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-chorizo-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID}, 'chorizo-pizza')">
+                            <button id="add-chorizo-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderPizzaBasket(${ID}, 'chorizo-pizza')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -214,7 +214,7 @@ function renderFunghiWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
          <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-funghi-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'funghi-pizza')">
+                            <button id="remove-funghi-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderPizzatoBasket(${ID}, 'funghi-pizza')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -223,7 +223,7 @@ function renderFunghiWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-pizza-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-funghi-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID}, 'funghi-pizza')">
+                            <button id="add-funghi-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderPizzaBasket(${ID}, 'funghi-pizza')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -247,7 +247,7 @@ function renderQuattroWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
          <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-quattro-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove pizza"  onclick="decreaseOrdertoBasket(${ID}, 'quattro-pizza')">
+                            <button id="remove-quattro-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove pizza"  onclick="decreaseOrderPizatoBasket(${ID}, 'quattro-pizza')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -256,7 +256,7 @@ function renderQuattroWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-pizza-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-quattro-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add pizza" onclick="increaseOrderBasket(${ID}, 'quattro-pizza')">
+                            <button id="add-quattro-pizza-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add pizza" onclick="increaseOrderPizzaBasket(${ID}, 'quattro-pizza')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -283,7 +283,7 @@ function renderWarmBeeWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
              <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-warm-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'warm-salad')">
+                            <button id="remove-warm-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderSaladtoBasket(${ID}, 'warm-salad')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -292,7 +292,7 @@ function renderWarmBeeWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-salad-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-warm-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID},'warm-salad')">
+                            <button id="add-warm-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderSaladBasket(${ID},'warm-salad')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -316,7 +316,7 @@ function renderMiniGreenWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
            <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-mini-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove  Salad" onclick="decreaseOrdertoBasket(${ID}, 'mini-salad')">
+                            <button id="remove-mini-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove  Salad" onclick="decreaseOrderSaladtoBasket(${ID}, 'mini-salad')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -325,7 +325,7 @@ function renderMiniGreenWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-salad-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-mini-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add Salad" onclick="increaseOrderBasket(${ID},  'mini-salad')">
+                            <button id="add-mini-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add Salad" onclick="increaseOrderSaladBasket(${ID},  'mini-salad')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -349,7 +349,7 @@ function renderSeeFoodWarenkorb(ArrObj, ID) {
             <div class="order-into-basket">
            <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-food-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'food-salad')">
+                            <button id="remove-food-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderSaladtoBasket(${ID}, 'food-salad')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -358,7 +358,7 @@ function renderSeeFoodWarenkorb(ArrObj, ID) {
                         <div id="total-amount-order-salad-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-food-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID}, 'food-salad')">
+                            <button id="add-food-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderSaladBasket(${ID}, 'food-salad')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             
@@ -382,7 +382,7 @@ function renderVeganSaladTofu(ArrObj, ID) {
             <div class="order-into-basket">
             <div class="add-remove-items">
                         <div class="remove-choice">
-                            <button id="remove-tofu-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrdertoBasket(${ID}, 'tofu-salad')">
+                            <button id="remove-tofu-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Remove burger" onclick="decreaseOrderSaladtoBasket(${ID}, 'tofu-salad')">
                             
                                 <i class="bi-dash" aria-hidden="true"></i>
                             
@@ -391,7 +391,7 @@ function renderVeganSaladTofu(ArrObj, ID) {
                         <div id="total-amount-order-salad-${ID}" class="total-amount"></div>
 
                         <div class="add-choice">
-                            <button id="add-tofu-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderBasket(${ID}, 'tofu-salad')">
+                            <button id="add-tofu-salad-${ID}" type="button" class="btn-icon btn-lg rounded-pill" aria-label="Add burger" onclick="increaseOrderSaladBasket(${ID}, 'tofu-salad')">
                             
                                 <i class="bi-plus" aria-hidden="true"></i>
                             

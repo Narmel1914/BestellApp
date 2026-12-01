@@ -3,18 +3,18 @@ function getOrderBurger(ID) {
 
     if (ID === 0) {
         getBurgertoBasket(ID);
-        increaseOrderBasket(ID, 'black-burger');
+        increaseOrderBurgerBasket(ID, 'black-burger');
     }
     else if (ID === 1) {
         getMeatBurgertoBasket(ID);
-        increaseOrderBasket(ID, 'meat-burger');
+        increaseOrderBurgerBasket(ID, 'meat-burger');
     }
     else if (ID === 2) {
         getRedBurgertoBasket(ID);
-        increaseOrderBasket(ID, 'red-burger');
+        increaseOrderBurgerBasket(ID, 'red-burger');
     }
     else if (ID === 3) {
         getBigChickenBurgertoBasket(ID);
-        increaseOrderBasket(ID, 'chicken-burger');
+        increaseOrderBurgerBasket(ID, 'chicken-burger');
     }
 }

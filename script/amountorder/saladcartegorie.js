@@ -4,20 +4,20 @@ function getOrderSalad(ID) {
 
     if (ID === 0) {
         getWarmBeefootBasket(ID);
-        increaseOrderBasket(ID, 'warm-salad');
+        increaseOrderSaladBasket(ID, 'warm-salad');
     }
 
     else if (ID === 1) {
         getMiniGreentoBasket(ID)
-        increaseOrderBasket(ID, 'mini-salad');
+        increaseOrdersaladBasket(ID, 'mini-salad');
     }
     else if (ID === 2) {
         getSaladSeeFoodtoBasket(ID)
-        increaseOrderBasket(ID, 'food-salad');
+        increaseOrderSaladBasket(ID, 'food-salad');
     }
     else if (ID === 3) {
         getVeganSaladTofutoBasket(ID)
-        increaseOrderBasket(ID, 'tofu-salad');
+        increaseOrderSaladBasket(ID, 'tofu-salad');
 
     }
 

@@ -240,3 +240,11 @@ function decreaseOrderSaladtoBasket(ID, productType) {
 
 }
 
+const basketBtn = document.querySelector(".basket");
+const basketContent = document.querySelector(".basket-content");
+
+function removeBasketfromIcons(event) {
+    event.preventDefault();
+    basketContent.classList.toggle("basket-content");
+
+}

@@ -28,7 +28,7 @@ function calculationItem(ID) {
         confirmBtn.textContent = `(${totalForButton})`;
     }
 
-
+    numberItemIntoBasket(ID);
 }
 
 function increaseOrderBurgerBasket(ID, productType) {

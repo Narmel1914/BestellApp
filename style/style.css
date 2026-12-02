@@ -221,14 +221,13 @@ logo-copyright {
 .footer-profile {
   background-color: #363534;
   width: 375px;
-
   height: 78px;
-  top: 852px;
+
   padding-top: 24px;
   padding-right: 25px;
   padding-bottom: 24px;
   padding-left: 25px;
-  gap: 64px;
+  gap: 20px;
   display: none;
   flex-direction: row;
 }

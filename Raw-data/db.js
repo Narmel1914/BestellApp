@@ -4,7 +4,7 @@ const burger_sandwiches =
         {
             name: "Veggie mushrroom black burger",
             price: 16.9,
-            description: "Mixed green salad,Tomatoes,Edemame,Mushrooms",
+            description: "Mixed green salad, Tomatoes, Edemame, Mushrooms",
             amount: 0,
             image: "../assets/img/VeggieBlackBurger.png"
         },
@@ -12,7 +12,7 @@ const burger_sandwiches =
         {
             name: "All meat burger",
             price: 15.9,
-            description: "Beef,Bacon,Dill pickels,Smoked cheese, Ketchup, BBQ souse",
+            description: "Beef, Bacon, Dill pickels, Smoked cheese, Ketchup, BBQ souse",
             amount: 0,
             image: "../assets/img/Allmeatburger.png"
         },
@@ -20,7 +20,7 @@ const burger_sandwiches =
         {
             name: "Beef red burger",
             price: 14.9,
-            description: "Beef,Cheese,Tomatoes,Lettuce,Onion",
+            description: "Beef, Cheese, Tomatoes, Lettuce, Onion",
             amount: 0,
             image: "../assets/img/Beefredburger.png"
         },
@@ -28,7 +28,7 @@ const burger_sandwiches =
         {
             name: "Big chicken burger",
             price: 15.9,
-            description: "Chicken,Cheese,Tomatoes,Lettuce,Onion,Bell,pepper",
+            description: "Chicken, Cheese, Tomatoes, Lettuce, Onion, Bell,pepper",
             amount: 0,
             image: "../assets/img/Bigchickenburger.png"
         },
@@ -63,7 +63,7 @@ const pizza_30cm =
         {
             name: "Quattro Formaggie with Chicken",
             price: 15.9,
-            description: "Chicken,Mozzarella,Gorgonzola,Fonina,Pamigiano Reggeiano",
+            description: "Chicken,Mozzarella, Gorgonzola, Fonina, Pamigiano Reggeiano",
             amount: 0,
             image: "../assets/img/QuattroformaggiwithChicken.png",
         },
@@ -75,7 +75,7 @@ const salad =
             name: "Warm beef arugula salad",
             price: 16.9,
             description:
-                "Beef,Arugula,Field salad,Greek feta, Cherry tomatoes, Sun-dried Tomates,Balsamic-vinegar dressing",
+                "Beef, Arugula, Field salad, Greek feta, Cherry tomatoes, Sun-dried Tomates, Balsamic-vinegar dressing",
             amount: 0,
             image: "../assets/img/Warmbeef.png",
         },
@@ -83,7 +83,7 @@ const salad =
         {
             name: "Mini green Salas",
             price: 7.9,
-            description: "Green salad,Cucumber,Carrots,Parsley,Radishes",
+            description: "Green salad, Cucumber, Carrots, Parsley, Radishes",
             amount: 0,
             image: "../assets/img/Minigreensalad.png",
         },
@@ -98,7 +98,7 @@ const salad =
         },
 
         {
-            name: "Vegan green salad with tofu",
+            name: "Vegan green  with tofu",
             price: 14.9,
             description:
                 "Green salad,Cherry tomatoes,Cucumber, Baby spinach, Edamame, Radisches, Bittercress, Tofu Peanuts",

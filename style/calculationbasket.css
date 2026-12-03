@@ -3,6 +3,7 @@
   flex-direction: column;
   width: 380px;
   height: auto;
+  align-items: center;
 }
 
 .calculation-top {
@@ -56,9 +57,9 @@ table {
 .calculation-bottom {
   display: flex;
   align-items: stretch;
+  justify-items: center;
   justify-content: space-between;
   width: 300px;
-
   background-color: #e76c1f;
   border-radius: 30px;
   overflow: hidden;
@@ -82,7 +83,7 @@ table {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1px;
+  gap: 10px;
   width: 246px;
   padding: 15px 20px;
 
@@ -108,6 +109,8 @@ table {
   display: flex;
   align-items: center;
   white-space: nowrap;
+  max-width: 200px;
+  gap: 60px;
 }
 
 .submit-payement {

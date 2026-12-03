@@ -3,17 +3,21 @@
   background-color: #363534;
   width: 435px;
   height: 604px;
-  margin: 30px 30px;
+
   border-top-left-radius: 30px;
   border-bottom-left-radius: 30px;
   display: flex;
   flex-direction: column;
-  transform: translateX(-490px);
-  position: sticky;
-  top: 0;
+  position: absolute;
   right: 0;
+  overflow-y: auto;
 }
 
+.basket-content-wrapper {
+  position: sticky;
+  top: 70px;
+  right: 0;
+}
 .empty-basket-text {
   flex-direction: column;
   justify-content: center;
@@ -35,6 +39,7 @@
 }
 .empty-cat {
   display: flex;
+  justify-content: center;
 }
 .empty-basket {
   width: 128px;
@@ -112,16 +117,7 @@
   font-size: 16px;
   text-align: center;
 }
-.calculation-bottom {
-  width: 300px;
-  height: 64px;
-  background-color: #e76c1f;
-  border-radius: 30px;
-  margin-top: 30px;
-  padding: 16px 16px;
-  display: flex;
-  justify-self: center;
-}
+
 .submit-payement {
   width: 246px;
   height: 38px;
@@ -136,8 +132,8 @@
 }
 .amound-price-basket {
   display: flex;
-
   flex-direction: column;
+  align-items: center;
 }
 .basket {
   background-color: #e76c1f;
@@ -158,10 +154,16 @@
 .all-basket {
   width: 340px;
   height: 300px;
+  overflow-y: auto;
 }
 .title-content-burger-to-basket {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-items: center;
+}
+.menu-basket-wrapper {
+  /*width: 900px;*/
+  display: flex;
+  flex-direction: column;
 }

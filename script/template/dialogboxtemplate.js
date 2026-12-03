@@ -1,6 +1,6 @@
 function renderDialogueTemplate(ID) {
   return /*html*/`
-      <div class="dialog-content">
+      <div class="dialog-content" id="dialog-content">
             <div class="dialog-actions">
               <button
                 type="button"

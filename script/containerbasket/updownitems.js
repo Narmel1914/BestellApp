@@ -120,8 +120,6 @@ function increaseOrderSaladBasket(ID, productType) {
 
 
 
-
-
 function decreaseOrderBurgertoBasket(ID, productType) {
 
     const burgerTypes = ['black-burger', 'meat-burger', 'red-burger', 'chicken-burger'];
@@ -161,6 +159,7 @@ function decreaseOrderBurgertoBasket(ID, productType) {
 }
 
 
+
 function decreaseOrderPizzatoBasket(ID, productType) {
 
     const pizzaTypes = ['margheritta-pizza', 'chorizo-pizza', 'funghi-pizza', 'quattro-pizza'];
@@ -198,6 +197,7 @@ function decreaseOrderPizzatoBasket(ID, productType) {
     }
     calculationItem(ID);
 }
+
 
 
 function decreaseOrderSaladtoBasket(ID, productType) {
@@ -240,11 +240,16 @@ function decreaseOrderSaladtoBasket(ID, productType) {
 
 }
 
-const basketBtn = document.querySelector(".basket");
-const basketContent = document.querySelector(".basket-content");
+
 
 function removeBasketfromIcons(event) {
+
+    const basketContent = document.getElementById("basket-link");
     event.preventDefault();
-    basketContent.classList.toggle("basket-content");
+    basketContent.style.display = "none";
+    basketContent.classList.toggle("basket-link");
+
+    const badge = document.getElementById("amount-items-into-basket");
+    bdge.textContent = "";
 
 }

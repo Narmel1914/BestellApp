@@ -246,7 +246,7 @@ function removeBasketfromIcons(event) {
 
     const basketContent = document.getElementById("basket-link");
     event.preventDefault();
-    basketContent.style.display = "none";
+    //basketContent.style.display = "none";
     basketContent.classList.toggle("basket-link");
 
     const badge = document.getElementById("amount-items-into-basket");

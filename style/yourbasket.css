@@ -8,6 +8,7 @@
   border-bottom-left-radius: 30px;
   display: flex;
   flex-direction: column;
+  transform: translateX(-100px);
   position: absolute;
   right: 0;
   overflow-y: auto;
@@ -17,22 +18,25 @@
   position: sticky;
   top: 70px;
   right: 0;
+  left: 0;
+  bottom: 0;
 }
 .empty-basket-text {
   flex-direction: column;
   justify-content: center;
   align-content: center;
-  transform: translateY(50px);
+  transform: translateY(120px);
   align-content: space-between;
   justify-content: space-between;
   gap: 15px;
-  margin: 0 40px;
+  margin: 0 20px;
 }
 .text-empty {
   font-family: "Palanquin", sans-serif;
   font-size: 24px;
   color: white;
   text-align: justify;
+  text-wrap: wrap;
 }
 .text-empty > h5 {
   text-align: justify;
@@ -52,7 +56,7 @@
   color: #fdeadc;
   font-family: "Palanquin", sans-serif;
   font-weight: 700;
-  font-style: bold;
+
   font-size: 32px;
   line-height: 120%;
   letter-spacing: 0%;
@@ -72,7 +76,8 @@
   align-items: center;
 }
 .burger-categorie-basket {
-  width: 330px;
+  width: 340px;
+
   height: auto;
   gap: 10px;
   margin-top: 10px;
@@ -92,6 +97,7 @@
 .pizza-basket > h4 {
   font-size: 16px;
   text-align: center;
+  display: flex;
 }
 
 .salad-categorie-basket {
@@ -116,6 +122,9 @@
 .salad-basket > h4 {
   font-size: 16px;
   text-align: center;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
 }
 
 .submit-payement {
@@ -163,7 +172,18 @@
   justify-items: center;
 }
 .menu-basket-wrapper {
-  /*width: 900px;*/
+  width: 100%;
   display: flex;
   flex-direction: column;
 }
+
+/*
+#name-burger {
+  width: 250px;
+  font-family: "Palanquin", sans-serif;
+  font-weight: 600;
+  text-align: left;
+  font-size: 20px;
+  color: #363534;
+  margin: 0 1px;
+} */

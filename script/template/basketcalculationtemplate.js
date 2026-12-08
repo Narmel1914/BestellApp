@@ -68,8 +68,45 @@ function getInfoDialog(ID) {
 function closeConfirmationDialog(ID) {
     const dialog = document.getElementById("payment-dialog");
     dialog.close();
+
+    for (let i = 0; i < burger_sandwiches.length; i++) {
+        burger_sandwiches[i].amount = 0;
+    }
+    for (let i = 0; i < pizza_30cm.length; i++) {
+        pizza_30cm[i].amount = 0;
+    }
+    for (let i = 0; i < salad.length; i++) {
+        salad[i].amount = 0;
+    }
+
+
+    const basketItems = document.getElementById("sum-all-categorie");
+    if (basketItems !== null) {
+        basketItems.innerHTML = "";
+    }
+
+    const calculation = document.getElementById("calculation-basket");
+    if (calculation !== null) {
+        calculation.innerHTML = "";
+    }
+
+
+    numberItemIntoBasket(ID);
+
+
+    const emptyMessage = document.getElementById("empty-basket-text-display");
+    if (emptyMessage !== null) {
+        emptyMessage.style.display = "flex";
+    }
+
+
+    const priceZone = document.querySelector(".amound-price-basket");
+    if (priceZone !== null) {
+        priceZone.style.display = "none";
+    }
 }
-/*Error*/
+
+
 
 function numberItemIntoBasket(ID) {
 

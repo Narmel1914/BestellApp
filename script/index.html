@@ -12,7 +12,7 @@
 
   <link rel="stylesheet" href="../style/rendersaladstyle.css" />
   <link rel="stylesheet" href="../style/responsive-style.css" />
-    <link rel="stylesheet" href="../style/progressbar.css" />
+  <link rel="stylesheet" href="../style/progressbar.css" />
   <link rel="stylesheet" href="../style/yourbasket.css" />
 
   <link rel="stylesheet" href="../style/calculationbasket.css" />
@@ -50,7 +50,7 @@
     <section class="heroe-section-content">
       <div class="landing-section">
 
-        <img class="img-pub" src="../assets/img/headline.png" alt="headline.png" </div>
+        <img class="img-pub" src="../assets/img/headline.png" alt="headline.png" />
         <div class="sublanding-section">
           <a href=""><img class="burger-icon" src="../assets/img/Ellipse 16.png" alt="" /></a>
         </div>
@@ -108,43 +108,43 @@
           </div>
         </div>
         <div class="basket-content-wrapper">
-             <div id="basket-link" class="basket-content">
-          <div class="title-your-basket">
-            <h3 class="title-basket">Your Basket</h3>
-          </div>
-          <div class="empty-basket-text" id="empty-basket-text-display">
-            <div class="text-empty">
-              <h5>
-                Nothing here yet. Go ahead and choose something delicious!
-              </h5>
+          <div id="basket-link" class="basket-content">
+            <div class="title-your-basket">
+              <h3 class="title-basket">Your Basket</h3>
             </div>
-            <div class="empty-cat">
-              <a href="#"><img class="empty-basket" src="../assets/icons/basket.png" alt="basket.png" /></a>
+            <div class="empty-basket-text" id="empty-basket-text-display">
+              <div class="text-empty">
+                <h5>
+                  Nothing here yet. Go ahead and choose something delicious!
+                </h5>
+              </div>
+              <div class="empty-cat">
+                <a href="#"><img class="empty-basket" src="../assets/icons/basket.png" alt="basket.png" /></a>
+              </div>
             </div>
-          </div>
 
-          <div class="amound-price-basket">
-            <div class="all-basket" id="sum-all-categorie">
-              <div id="black-burger-basket"></div>
-              <div id="meat-burger-basket"></div>
-              <div id="red-burger-basket"></div>
-              <div id="big-chicken-burger-basket"></div>
+            <div class="amound-price-basket">
+              <div class="all-basket" id="sum-all-categorie">
+                <div id="black-burger-basket"></div>
+                <div id="meat-burger-basket"></div>
+                <div id="red-burger-basket"></div>
+                <div id="big-chicken-burger-basket"></div>
 
-              <div id="margheritta-basket"></div>
-              <div id="chorizo-basket"></div>
-              <div id="funghi-basket"></div>
-              <div id="quattro-basket"></div>
+                <div id="margheritta-basket"></div>
+                <div id="chorizo-basket"></div>
+                <div id="funghi-basket"></div>
+                <div id="quattro-basket"></div>
 
-              <div id="warm-basket"></div>
-              <div id="mini-basket"></div>
-              <div id="food-basket"></div>
-              <div id="tofu-basket"></div>
+                <div id="warm-basket"></div>
+                <div id="mini-basket"></div>
+                <div id="food-basket"></div>
+                <div id="tofu-basket"></div>
+              </div>
+              <div id="calculation-basket" class="calculation-content"></div>
             </div>
-            <div id="calculation-basket" class="calculation-content"></div>
           </div>
         </div>
-        </div>
-       
+
       </div>
       <br /><br /><br /><br /><br /><br />
     </section>
@@ -152,45 +152,48 @@
       <dialog id="payment-dialog" class="payment-dialog"></dialog>
     </section>
   </main>
-
-  <footer class="footer-wrapper">
-    <div class="footer-wrapper-content">
-      <div class="footer-content">
-        <div class="logo-copyright-name">
-          <div class="logo-copyright">
-            <a href="#"><img src="../assets/icons/copyright.png" alt="copyright" /></a>
+  <div class="footer">
+    <footer class="footer-wrapper">
+      <div class="footer-wrapper-content">
+        <div class="footer-content">
+          <div class="logo-copyright-name">
+            <div class="logo-copyright">
+              <a href="#"><img src="../assets/icons/copyright.png" alt="copyright" /></a>
+            </div>
+            <div id="year-copyright">
+              <h6>2026</h6>
+            </div>
+            <div class="name-copyright">
+              <h6>BurgerHouse</h6>
+            </div>
           </div>
-          <div id="year-copyright">
-            <h6>2026</h6>
-          </div>
-          <div class="name-copyright">
-            <h6>BurgerHouse</h6>
-          </div>
-        </div>
 
           <div class="info-cookie">
-           <div class="info-imprint">
-          <h6>Imprint</h6>
-        </div>
+            <div class="info-imprint">
+              <h6>Imprint</h6>
+            </div>
 
-        <div class="cookie">
-          <h6>Cookie Preferences</h6>
-        </div>
+            <div class="cookie">
+              <h6>Cookie Preferences</h6>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </footer>
-  <div class="footer-profile">
-    <div class="home"> <img src="../assets/icons/home.png" alt=""></div>
-    <div class="person"> <img src="../assets/icons/person.png" alt=""></div>
-    <div class="takeout_dining_2.png"> <img src="../assets/icons/takeout_dining_2.png" alt=""></div>
-    <div class="basket">
+    </footer>
+    <div class="footer-profile">
+      <div class="home"> <img src="../assets/icons/home.png" alt=""></div>
+      <div class="person"> <img src="../assets/icons/person.png" alt=""></div>
+      <div class="takeout_dining_2.png"> <img src="../assets/icons/takeout_dining_2.png" alt=""></div>
+      <div class="basket">
 
-      <a href="#basket-link"  class="button"  onclick=" removeBasketfromIcons(event)"> <img src="../assets/icons/basket.png" alt="">
-      </a>
-      <span id="amount-items-into-basket"></span>
+        <a href="#basket-link" class="button" onclick=" removeBasketfromIcons(event)"> <img
+            src="../assets/icons/basket.png" alt="">
+        </a>
+        <span id="amount-items-into-basket"></span>
+      </div>
     </div>
   </div>
+
 </body>
 
 

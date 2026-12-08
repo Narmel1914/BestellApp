@@ -1,8 +1,8 @@
 .burger-sandwiche {
   display: flex;
   flex-direction: column;
-  /*justify-items: center;
-  align-self: center;*/
+  justify-items: center;
+  /*align-self: center;*/
   margin: 30px 0;
   gap: 16px;
   width: 900px;
@@ -24,7 +24,8 @@
   display: flex;
   flex-direction: row;
   height: 141px;
-  width: 713px;
+  max-width: 713px;
+
   border-radius: 12px;
   align-items: center;
   align-content: space-between;

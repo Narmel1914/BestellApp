@@ -8,6 +8,7 @@
 }
 html {
   margin: 0;
+  width: 100%;
 }
 body {
   max-width: 1440px;
@@ -19,23 +20,23 @@ body {
 
 .landing-section {
   width: 1440px;
-  /**/
 }
 .main {
   max-width: 1440px;
-  width: 100%; /*calc(100vh - 146px)*/
+
   height: 100vh;
   margin-left: auto;
   margin-right: auto;
 }
 .header-wrapper {
+  width: 100%;
+  max-width: 1440px;
   background-color: #e76c1f;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 1440px;
-  padding-left: 60px;
-  padding-right: 60px;
+  padding-left: 30px;
+  padding-right: 30px;
   position: fixed;
   top: 0;
   z-index: 10;
@@ -91,7 +92,7 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
-  transform: translateY(-110px);
+  transform: translateY(-70px);
 }
 
 .restaurant-wrapper-content {
@@ -216,6 +217,13 @@ logo-copyright {
   flex-direction: row;
   justify-content: space-between;
   gap: 72px;
+}
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
 }
 .footer-wrapper-content {
   display: flex;

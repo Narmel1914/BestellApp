@@ -11,6 +11,8 @@
   transform: translateX(-100px);
   position: absolute;
   right: 0;
+  top: 0;
+
   overflow-y: auto;
 }
 
@@ -106,7 +108,7 @@
   gap: 10px;
   margin-top: 10px;
   border-radius: 20px;
-  /*padding: 20px;*/
+  padding: 0 15px;
   background-color: #fdeadc;
   display: flex;
   flex-direction: column;
@@ -115,7 +117,7 @@
 .title-content-salad-to-basket {
   display: flex;
   flex-direction: row;
-  transform: translateX(-30px);
+  transform: translateX(30px);
   gap: 3px;
 }
 
@@ -163,6 +165,7 @@
 .all-basket {
   width: 340px;
   height: 300px;
+  overflow: hidden;
   overflow-y: auto;
 }
 .title-content-burger-to-basket {
@@ -177,13 +180,12 @@
   flex-direction: column;
 }
 
-/*
-#name-burger {
-  width: 250px;
-  font-family: "Palanquin", sans-serif;
-  font-weight: 600;
-  text-align: left;
-  font-size: 20px;
-  color: #363534;
-  margin: 0 1px;
-} */
+.basket-burger > h4 {
+  font-size: 16px;
+  text-align: center;
+  display: flex;
+}
+
+#pizza-price {
+  font-size: 900;
+}

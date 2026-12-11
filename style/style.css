@@ -19,24 +19,25 @@ body {
 }
 
 .landing-section {
-  width: 1440px;
+  max-width: 1440px;
+  width: 100%;
 }
 .main {
   max-width: 1440px;
-
+  width: 100%;
   height: 100vh;
   margin-left: auto;
   margin-right: auto;
 }
 .header-wrapper {
-  width: 100%;
   max-width: 1440px;
+  width: 100%;
   background-color: #e76c1f;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-left: 30px;
-  padding-right: 30px;
+  padding-left: 120px;
+  padding-right: 120px;
   position: fixed;
   top: 0;
   z-index: 10;
@@ -44,7 +45,7 @@ body {
 .burger-menu-content {
   display: flex;
 }
-
+/*
 header {
   display: flex;
   height: 64px;
@@ -54,7 +55,7 @@ header {
   justify-content: center;
   position: fixed;
 }
-
+*/
 .img-bestellApp {
   height: 45px;
   gap: 4px;
@@ -78,6 +79,7 @@ header {
 .img-pub {
   max-width: 1440px;
   width: 100%;
+
   /* height: 508px;*/
 }
 .sublanding-section {
@@ -174,6 +176,7 @@ header {
   background-color: #e76c1f;
   width: 100%;
   display: flex;
+  justify-content: center;
 }
 footer {
   display: flex;
@@ -234,7 +237,6 @@ logo-copyright {
   background-color: #363534;
   width: 375px;
   height: 78px;
-
   padding-top: 24px;
   padding-right: 25px;
   padding-bottom: 24px;
@@ -242,6 +244,7 @@ logo-copyright {
   gap: 20px;
   display: none;
   flex-direction: row;
+  justify-content: center;
 }
 
 .bi-plus,
@@ -262,7 +265,6 @@ logo-copyright {
   flex-direction: row;
   align-items: flex-start;
   max-width: 1440px;
-  gap: 16px;
 }
 
 .left-categorie {

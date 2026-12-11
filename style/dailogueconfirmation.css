@@ -44,9 +44,6 @@
   transform: translateX(170px);
 }
 
-.dialog-btn-confirm:hover {
-  background-color: none;
-}
 /*
 .dialog-btn-confirm:active {
   transform: scale(0.97);

@@ -68,6 +68,10 @@ function getInfoDialog(ID) {
 function closeConfirmationDialog(ID) {
     const dialog = document.getElementById("payment-dialog");
     dialog.close();
+    const basketClose = document.getElementById("basket-link");
+    basketClose.style.display = 'none';
+
+
 
     for (let i = 0; i < burger_sandwiches.length; i++) {
         burger_sandwiches[i].amount = 0;

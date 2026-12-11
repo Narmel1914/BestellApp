@@ -1,9 +1,27 @@
-@media screen and (min-width: 1146px) and (max-width: 1440px) {
-  html {
-    width: 100%;
+@media screen and (max-width: 1920px) {
+  header {
+    padding: 0 max(120px, calc(50% - 720px));
   }
 
+  footer {
+    padding: 0 max(120px, calc(50% - 720px));
+  }
+}
+
+@media screen and (min-width: 1146px) and (max-width: 1440px) {
   header {
+    padding: 0 max(120px, calc(50% - 720px));
+  }
+
+  footer {
+    padding: 0 max(120px, calc(50% - 720px));
+  }
+  html {
+    width: 100%;
+    max-width: 1440px;
+  }
+
+  .header-wrapper {
     width: 100%;
     max-width: 1440px;
     display: flex;
@@ -15,7 +33,6 @@
     width: 100%;
     display: flex;
     justify-self: center;
-    /* padding: 0;*/
   }
 
   .img-bestellApp {
@@ -54,7 +71,6 @@
   .heroe-section-content {
     display: flex;
     flex-direction: column;
-    /*  max-width: 343px;*/
     height: auto;
   }
 
@@ -84,7 +100,10 @@
     height: 128px;
     gap: 72px;
   }
-
+  .all-basket {
+    max-width: 300px;
+    width: 100%;
+  }
   .burger-menu-content {
     display: none;
   }
@@ -96,7 +115,6 @@
 
   .img-cat1 {
     width: 100%;
-
     display: flex;
     flex-direction: row;
     gap: 2px;
@@ -106,7 +124,6 @@
 
   .img-cat2 {
     width: 100%;
-
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -119,7 +136,6 @@
     display: flex;
     flex-direction: row;
     justify-content: center;
-    /*transform: translateY(-40px);*/
     align-items: center;
     gap: 10px;
   }
@@ -148,11 +164,6 @@
     width: 100%;
   }
 
-  /*
-  .restaurant-wrapper-content {
-    flex-direction: column-reverse;
-  }
-*/
   .burger-sandwiche {
     display: flex;
     flex-direction: column;
@@ -172,8 +183,6 @@
     margin: 20px 0;
     gap: 5px;
     margin-bottom: 30px;
-    /*align-items: center;
-    align-items: center;*/
     align-items: center;
     justify-self: center;
     width: 100%;
@@ -185,7 +194,6 @@
     align-self: center;
     margin: 20px 0;
     gap: 5px;
-    /*align-items: center;*/
     align-items: center;
     justify-self: center;
     width: 100%;
@@ -202,7 +210,7 @@
   .single-menu-pizza {
     flex-direction: column;
     height: auto;
-    /* width: 100%;*/
+    width: 100%;
     align-items: center;
     justify-self: center;
   }
@@ -210,7 +218,7 @@
   .single-menu-salad {
     flex-direction: column;
     height: auto;
-    /*width: 335px;*/
+
     align-items: center;
     justify-self: center;
   }
@@ -352,7 +360,6 @@
   .pizza {
     font-size: 32px;
     align-items: center;
-    transform: translateY(20px);
   }
 
   .salad-title {
@@ -380,10 +387,6 @@
     display: none;
   }
 
-  .all-basket {
-    width: 100%;
-  }
-
   .calculation-content {
     width: 100%;
   }
@@ -398,6 +401,7 @@
 
   .all-3-categorie-wrapper {
     width: 100%;
+    justify-content: center;
   }
 
   .burger-categorie-basket {
@@ -416,37 +420,74 @@
 }
 
 @media screen and (min-width: 913px) and (max-width: 1145px) {
-  .header-wrapper {
-    display: flex;
+  .landing-section {
     width: 100%;
-    display: flex;
     max-width: 1440px;
+    background-position: center;
+    display: flex;
+  }
+  .header-wrapper {
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
   }
 
   .menu-catalogue {
     width: 100%;
+    max-width: 1440px;
   }
 
   .single-menu-burger {
+    width: 100%;
+    max-width: 1440px;
     flex-direction: column;
     height: auto;
-    width: 335px;
     align-items: center;
     justify-self: center;
   }
 
   .single-menu-pizza {
+    width: 100%;
+    max-width: 1440px;
     flex-direction: column;
     height: auto;
-    width: 335px;
+
     align-items: center;
     justify-self: center;
   }
+  .img-cat1 {
+    max-width: 1440px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+  }
+  .img-cat2 {
+    max-width: 1440px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+  }
 
+  .img-cat3 {
+    max-width: 1440px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+  }
   .single-menu-salad {
+    width: 100%;
+    max-width: 1440px;
     flex-direction: column;
     height: auto;
-    width: 335px;
     align-items: center;
     justify-self: center;
   }
@@ -530,8 +571,6 @@
   }
 
   .footer-wrapper-content {
-    /*display: flex;*/
-
     flex-direction: row;
     gap: 30px;
   }
@@ -553,14 +592,15 @@
   }
 
   .burger-sandwiche {
+    width: 100%;
+    max-width: 1440px;
     display: flex;
     flex-direction: column;
-    align-self: center;
+    align-items: center;
     margin: 20px 0;
     gap: 5px;
     margin-bottom: 60px;
-    justify-self: center;
-    width: 100%;
+    justify-items: center;
   }
 
   .restaurant-wrapper {
@@ -608,9 +648,19 @@
     display: flex;
   }
   .all-basket {
-    width: 340px;
+    max-width: 300px;
+    width: 100%;
     height: 300px;
     overflow-y: auto;
+    overflow: unset;
+  }
+  .all-3-categorie {
+    max-width: 1440px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
   }
 }
 
@@ -848,8 +898,6 @@
     opacity: 4;
     border-radius: 16px;
     display: flex;
-
-    padding: 0 10px;
     transform: translateY(-80px);
   }
 
@@ -895,7 +943,7 @@
     flex-direction: column;
     max-width: 300px;
     width: 100%;
-    transform: translateY(3500px);
+    transform: translateY(3630px);
   }
   .cookie {
     display: flex;
@@ -928,9 +976,7 @@
     width: 100%;
     gap: 50px;
     position: fixed;
-
     bottom: 0;
-
     z-index: 10;
   }
 
@@ -948,15 +994,16 @@
     width: 270px;
     display: flex;
     flex-direction: column;
+    justify-content: center;
   }
 
   .img-cat1 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    align-self: flex-end;
+    justify-content: center;
+    padding-left: 120px;
     gap: 1px;
-    transform: translateX(80px);
   }
 
   .img-cat2 {
@@ -967,12 +1014,12 @@
   }
 
   .img-cat3 {
-    transform: translateY(-60px);
     gap: 1px;
     align-items: center;
     display: flex;
     flex-direction: column;
-    padding-left: 100px;
+    transform: translateY(-60px);
+    padding-left: 120px;
   }
 
   .restaurant-description {
@@ -1021,11 +1068,6 @@
     justify-content: center;
     margin: 0 auto;
   }
-
-  /*
-  .restaurant-wrapper-content {
-    flex-direction: column;
-  }*/
 
   .burger-sandwiche {
     display: flex;
@@ -1095,7 +1137,7 @@
 
   .burger-categorie {
     display: flex;
-    /*max-width: 306px;*/
+
     width: 100%;
   }
 
@@ -1148,7 +1190,7 @@
     font-family: "Palanquin", sans-serif;
     font-weight: 600;
     text-align: left;
-    /*font-size: 20px;*/
+
     color: #363534;
     margin: 0 1px;
   }
@@ -1158,7 +1200,7 @@
     font-family: "Palanquin", sans-serif;
     font-weight: 600;
     text-align: left;
-    /*font-size: 20px;*/
+
     color: #363534;
     line-height: 1.2;
     text-wrap: wrap;
@@ -1218,16 +1260,15 @@
   }
 
   .burger {
-    font-size: 32px;
+    font-size: 24px;
     display: flex;
-    text-align: left;
-    align-items: flex-start;
-    display: flex;
+    text-align: center;
     align-items: center;
+    transform: translateY(-10px);
   }
 
   .pizza {
-    font-size: 32px;
+    font-size: 24px;
     display: flex;
     text-align: left;
     align-items: flex-start;
@@ -1236,7 +1277,7 @@
   }
 
   .salad-title {
-    font-size: 32px;
+    font-size: 24px;
     display: flex;
     text-align: left;
     align-items: flex-start;
@@ -1249,7 +1290,6 @@
     width: 58px;
     height: 60px;
     display: flex;
-    /*transform: translateY(20px);*/
   }
 
   .img-pizza-categorie {
@@ -1301,27 +1341,33 @@
   .basket-content {
     box-sizing: border-box;
     max-width: 300px;
-    height: auto;
     width: 100%;
-    transform: translateX(10px);
+    height: auto;
+
+    transform: translateX(20px);
     flex-direction: column;
     display: none;
+    overflow: hidden;
   }
 
   .all-basket {
     width: 100%;
-  }
-
-  .title-content-salad-to-basket {
     max-width: 300px;
-    /*width: 100%;*/
+    height: 250px;
+    overflow: hidden;
+    overflow-y: auto;
   }
-
-  .salad-basket {
-    display: flex;
-    align-items: center;
+  .title-content-burger-to-basket {
+    max-width: 260px;
+    align-items: flex-start;
   }
-
+  .title-content-salad-to-basket {
+    max-width: 260px;
+    text-align: left;
+  }
+  .pizza-categorie-basket .add-remove-items {
+    gap: 0;
+  }
   .buy-now-wrapper {
     display: flex;
     gap: 200px;
@@ -1330,11 +1376,13 @@
   .salad-categorie-basket {
     max-width: 250px;
     height: auto;
+    padding: 0 0;
   }
 
   .pizza-categorie-basket {
     max-width: 260px;
     height: auto;
+    padding: 0 0;
   }
 
   button:not(:disabled) {
@@ -1399,23 +1447,27 @@
   .info-cookie {
     gap: 0px;
   }
+
   .salad-basket > h4 {
+    display: flex;
     font-size: 16px;
     text-align: center;
-    padding-left: 50px;
+    text-wrap: wrap;
   }
   .add-choice {
     width: 90px;
   }
   .calculation-top {
-    width: 260px;
+    max-width: 260px;
+    width: 100%;
   }
   .calculation-bottom {
     display: flex;
     align-items: center;
     justify-items: center;
     justify-content: space-between;
-    width: 200px;
+    max-width: 240px;
+    width: 100%;
     background-color: #e76c1f;
     border-radius: 30px;
     overflow: hidden;
@@ -1431,18 +1483,14 @@
     max-width: 300px;
     width: 100%;
     transform: translateY(-880px);
-    /*position: absolute;
-    top: 0px;
-    right: 0;
-    left: 0;
-    bottom: 0;*/
   }
   .menu-catalogue {
     max-width: 300px;
     width: 100%;
   }
   .calculation-content {
-    width: 260px;
+    max-width: 260px;
+    width: 100%;
   }
   .restaurant-wrapper {
     max-width: 280px;
@@ -1452,12 +1500,32 @@
   td,
   tr {
     color: white;
-    padding-left: 0px;
-    padding-right: 0px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .basket-table {
+    max-width: 300px;
+    width: 100%;
   }
   .payment-dialog {
-    max-width: 280px;
+    max-width: 260px;
     height: 300px;
     width: 100%;
+
+    align-content: center;
+    justify-self: center;
+  }
+  .dialog-btn-confirm {
+    transform: translateX(100px);
+  }
+  .burger-categorie-basket {
+    max-width: 300px;
+    width: 100%;
+  }
+
+  .title-basket {
+    font-weight: 500;
+    font-size: 24px;
   }
 }
